@@ -32,15 +32,12 @@ Objetivo: a visita virar conversão. Sem conversão a estratégia de lance não 
 
 ### Virada pra Maximizar conversões
 
-- Critério: **mais de 50 conversões em 7 dias, de forma consistente** (repetir o número em pelo menos 2 semanas seguidas).
-- Antes da virada, conferir que só a ação certa está como primária na meta da campanha. Maximizar conversões aprende com o que estiver como primária: clique em botão como primária faz o Google comprar curioso.
-- Trocar em Configurações > Lances. Avisar o dono: a campanha entra em aprendizado por alguns dias e o CPA da primeira semana oscila.
+Critérios, passo a passo da troca e caminho de volta em `references/escada-de-lances.md`. Resumo: **15 ou mais conversões reais em 30 dias, em 2 leituras seguidas**, com só a ação real como primária.
 
-## Fase 4: Maximizar conversões
+## Fase 4: Maximizar conversões e CPA desejado
 
-- **Rodar assim por ao menos 30 dias** sem mexer na estratégia de lance.
-- Nesse período, a manutenção abaixo continua (negativas, anúncios, extensões); mudança grande de verba (mais de 20% de uma vez) reinicia o aprendizado.
-- Depois dos 30 dias, se o CPA estiver estável, avaliar com o dono definir **CPA desejado** perto do CPA real dos últimos 30 dias.
+- **Rodar ao menos 30 dias** sem mexer na estratégia de lance; verba só em degraus de até 20%.
+- Subir pra **CPA desejado** com 30 ou mais conversões reais em 30 dias e CPA estável, alvo no CPA real ou até 10% acima. Regras e sinais de descida em `references/escada-de-lances.md`.
 - Com Maximizar conversões, ajuste de lance por dia, local e dispositivo é ignorado (só o -100% em dispositivo vale). A revisão de dia e local passa a ser decisão de programação ou de exclusão.
 
 ## Rotina de manutenção

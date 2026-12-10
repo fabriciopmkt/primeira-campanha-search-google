@@ -44,7 +44,7 @@ Ponto de partida; o número final é do dono.
 1. Pegar as 5 a 10 palavras principais da lista "Entra" e anotar a faixa baixa e a alta do lance da parte superior da página.
 2. **CPC máximo inicial:** entre a faixa baixa e a alta dessas palavras. Abaixo da faixa baixa o anúncio quase não entra no leilão; perto da alta, a verba compra poucos cliques.
 3. **Verba diária:** pelo menos **10 cliques por dia** no CPC máximo (verba ≥ 10 × CPC). Com menos, a campanha leva semanas pra mostrar qualquer padrão.
-4. **Conta da fase 3:** com a taxa de conversão esperada da LP (sem histórico, usar 2% a 5% como hipótese), quantos cliques por semana a verba compra e quantas conversões isso dá. Mostrar ao dono quanto falta pra chegar a 50 conversões em 7 dias; com verba pequena isso pode levar meses, e a campanha segue em Maximizar cliques enquanto isso.
+4. **Conta da fase 3:** com a taxa de conversão esperada da LP (sem histórico, usar 2% a 5% como hipótese), quantos cliques por semana a verba compra e quantas conversões isso dá. Mostrar ao dono quanto falta pra chegar a 15 conversões reais em 30 dias (régua em `references/escada-de-lances.md`); com verba pequena isso pode levar meses, e a campanha segue em Maximizar cliques enquanto isso.
 5. Levar ao dono uma tabela: CPC máximo, verba diária, cliques por dia estimados, conversões por semana estimadas.
 
 ## Checklist pra sair da fase 0
